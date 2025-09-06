@@ -1,0 +1,17 @@
+express-validator => 
+use kiya gaya hai input validation ke liye:
+
+Email valid hona chahiye.
+
+Firstname minimum 3 characters.
+
+Password minimum 6 characters.
+
+Vehicle details (color, plate, capacity, type) properly validated hai.
+
+=======================================================
+generateAuthToken() → JWT token generate karta hai with expiry.
+
+comparePassword() → password ko bcrypt se verify karta hai.
+
+hashPassword() → password ko save karne se pehle hash karta hai.
